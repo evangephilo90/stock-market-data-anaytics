@@ -1,4 +1,102 @@
-# Stock Market Data Analytics
+# Stock Market Data Analytics Dashboard
+
+An interactive stock market analytics dashboard built using Python to explore Indian stock market data, analyze historical performance, and visualize market trends.
+
+## Project Overview
+
+This project provides an interactive dashboard for analyzing stocks from major NSE indices:
+
+- NIFTY 50
+- NIFTY BANK
+- NIFTY FINANCIAL SERVICES (FINNIFTY)
+
+Users can select individual stocks, compare their performance against an index benchmark, and explore historical market data through interactive charts.
+
+## Features
+
+- Select stocks from major NSE indices.
+- Retrieve historical stock market data using Yahoo Finance.
+- Analyze historical stock prices and returns.
+- Calculate 20-day and 50-day moving averages.
+- Visualize daily returns and monthly performance.
+- Analyze annualized volatility and maximum drawdown.
+- View stock performance against a benchmark index.
+- Export historical data as CSV files.
+- Interactive charts and visualizations.
+
+## Technologies Used
+
+- Python
+- Streamlit
+- Pandas
+- NumPy
+- Yahoo Finance (yfinance)
+- Plotly
+- PyArrow
+
+## Project Structure
+
+```text
+stock-market-data-analytics/
+│
+├── app.py
+├── requirements.txt
+├── README.md
+├── .gitignore
+│
+└── data/
+    └── README.md
+```
+
+## Installation and Setup
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/evangephilo90/stock-market-data-anaytics.git
+```
+
+### 2. Navigate into the project folder
+
+```bash
+cd stock-market-data-anaytics
+```
+
+### 3. Install dependencies
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+### 4. Run the dashboard
+
+```bash
+python -m streamlit run app.py
+```
+
+The dashboard will open in your web browser.
+
+## Data Source
+
+Historical stock market data is retrieved using Yahoo Finance through the `yfinance` Python library.
+
+Index constituent lists are retrieved from NSE Indices when available, with built-in fallback lists.
+
+Data availability and index constituents may change over time.
+
+## Disclaimer
+
+This project is intended for educational and analytical purposes only. It does not provide investment advice or trading recommendations.
+
+## Author
+
+**Evangeline Philo**
+
+GitHub: https://github.com/evangephilo90
+
+---
+
+If you find this project useful, feel free to explore the repository and share your feedback.# Stock Market Data Analytics
 
 An interactive Python dashboard for analysing NSE stocks in the **NIFTY 50**, **NIFTY BANK**, and **NIFTY FINANCIAL SERVICES (FINNIFTY)** universes.
 
